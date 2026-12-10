@@ -1,0 +1,1150 @@
+{
+ "source": "SYNTHETIC mock forecast for coursework - not real weather data",
+ "issued": "2026-12-01",
+ "rain_threshold_mm": 5.0,
+ "regions": {
+  "ludhiana": {
+   "state": "Punjab",
+   "aliases": [
+    "ludhiana",
+    "punjab"
+   ],
+   "forecast": [
+    {
+     "date": "2026-12-01",
+     "rain_mm": 0.5,
+     "max_temp_c": 22.0,
+     "alert": null
+    },
+    {
+     "date": "2026-12-02",
+     "rain_mm": 0,
+     "max_temp_c": 28.8,
+     "alert": null
+    },
+    {
+     "date": "2026-12-03",
+     "rain_mm": 0,
+     "max_temp_c": 29.4,
+     "alert": null
+    },
+    {
+     "date": "2026-12-04",
+     "rain_mm": 0,
+     "max_temp_c": 30.4,
+     "alert": null
+    },
+    {
+     "date": "2026-12-05",
+     "rain_mm": 0,
+     "max_temp_c": 22.9,
+     "alert": null
+    },
+    {
+     "date": "2026-12-06",
+     "rain_mm": 0,
+     "max_temp_c": 21.8,
+     "alert": null
+    },
+    {
+     "date": "2026-12-07",
+     "rain_mm": 0.5,
+     "max_temp_c": 24.2,
+     "alert": null
+    },
+    {
+     "date": "2026-12-08",
+     "rain_mm": 0,
+     "max_temp_c": 18.4,
+     "alert": null
+    },
+    {
+     "date": "2026-12-09",
+     "rain_mm": 0,
+     "max_temp_c": 25.5,
+     "alert": null
+    },
+    {
+     "date": "2026-12-10",
+     "rain_mm": 25.1,
+     "max_temp_c": 27.5,
+     "alert": "Heavy rain - field work not advised"
+    },
+    {
+     "date": "2026-12-11",
+     "rain_mm": 9.9,
+     "max_temp_c": 17.9,
+     "alert": "Moderate rain - field work not advised"
+    },
+    {
+     "date": "2026-12-12",
+     "rain_mm": 0,
+     "max_temp_c": 27.4,
+     "alert": null
+    },
+    {
+     "date": "2026-12-13",
+     "rain_mm": 1.2,
+     "max_temp_c": 28.7,
+     "alert": null
+    },
+    {
+     "date": "2026-12-14",
+     "rain_mm": 2.0,
+     "max_temp_c": 22.4,
+     "alert": null
+    },
+    {
+     "date": "2026-12-15",
+     "rain_mm": 0,
+     "max_temp_c": 25.2,
+     "alert": null
+    },
+    {
+     "date": "2026-12-16",
+     "rain_mm": 1.2,
+     "max_temp_c": 21.3,
+     "alert": null
+    },
+    {
+     "date": "2026-12-17",
+     "rain_mm": 0,
+     "max_temp_c": 21.4,
+     "alert": null
+    },
+    {
+     "date": "2026-12-18",
+     "rain_mm": 0,
+     "max_temp_c": 23.3,
+     "alert": null
+    },
+    {
+     "date": "2026-12-19",
+     "rain_mm": 0,
+     "max_temp_c": 25.5,
+     "alert": null
+    },
+    {
+     "date": "2026-12-20",
+     "rain_mm": 0.5,
+     "max_temp_c": 27.1,
+     "alert": null
+    },
+    {
+     "date": "2026-12-21",
+     "rain_mm": 0.5,
+     "max_temp_c": 22.9,
+     "alert": null
+    },
+    {
+     "date": "2026-12-22",
+     "rain_mm": 0,
+     "max_temp_c": 26.6,
+     "alert": null
+    },
+    {
+     "date": "2026-12-23",
+     "rain_mm": 0,
+     "max_temp_c": 25.1,
+     "alert": null
+    },
+    {
+     "date": "2026-12-24",
+     "rain_mm": 24.5,
+     "max_temp_c": 28.4,
+     "alert": "Heavy rain - field work not advised"
+    },
+    {
+     "date": "2026-12-25",
+     "rain_mm": 0,
+     "max_temp_c": 22.8,
+     "alert": null
+    },
+    {
+     "date": "2026-12-26",
+     "rain_mm": 0.5,
+     "max_temp_c": 21.0,
+     "alert": null
+    },
+    {
+     "date": "2026-12-27",
+     "rain_mm": 0,
+     "max_temp_c": 28.1,
+     "alert": null
+    },
+    {
+     "date": "2026-12-28",
+     "rain_mm": 0,
+     "max_temp_c": 27.9,
+     "alert": null
+    },
+    {
+     "date": "2026-12-29",
+     "rain_mm": 0,
+     "max_temp_c": 23.3,
+     "alert": null
+    },
+    {
+     "date": "2026-12-30",
+     "rain_mm": 0,
+     "max_temp_c": 24.3,
+     "alert": null
+    },
+    {
+     "date": "2026-12-31",
+     "rain_mm": 2.0,
+     "max_temp_c": 30.7,
+     "alert": null
+    },
+    {
+     "date": "2027-01-01",
+     "rain_mm": 0,
+     "max_temp_c": 29.1,
+     "alert": null
+    },
+    {
+     "date": "2027-01-02",
+     "rain_mm": 0,
+     "max_temp_c": 18.8,
+     "alert": null
+    },
+    {
+     "date": "2027-01-03",
+     "rain_mm": 0,
+     "max_temp_c": 19.0,
+     "alert": null
+    },
+    {
+     "date": "2027-01-04",
+     "rain_mm": 0,
+     "max_temp_c": 21.1,
+     "alert": null
+    },
+    {
+     "date": "2027-01-05",
+     "rain_mm": 0,
+     "max_temp_c": 29.8,
+     "alert": null
+    },
+    {
+     "date": "2027-01-06",
+     "rain_mm": 0.5,
+     "max_temp_c": 18.5,
+     "alert": null
+    },
+    {
+     "date": "2027-01-07",
+     "rain_mm": 0.5,
+     "max_temp_c": 21.2,
+     "alert": null
+    },
+    {
+     "date": "2027-01-08",
+     "rain_mm": 0,
+     "max_temp_c": 22.7,
+     "alert": null
+    },
+    {
+     "date": "2027-01-09",
+     "rain_mm": 2.0,
+     "max_temp_c": 21.3,
+     "alert": null
+    },
+    {
+     "date": "2027-01-10",
+     "rain_mm": 0.5,
+     "max_temp_c": 29.9,
+     "alert": null
+    },
+    {
+     "date": "2027-01-11",
+     "rain_mm": 1.2,
+     "max_temp_c": 27.6,
+     "alert": null
+    },
+    {
+     "date": "2027-01-12",
+     "rain_mm": 1.2,
+     "max_temp_c": 25.5,
+     "alert": null
+    },
+    {
+     "date": "2027-01-13",
+     "rain_mm": 2.0,
+     "max_temp_c": 23.4,
+     "alert": null
+    },
+    {
+     "date": "2027-01-14",
+     "rain_mm": 0,
+     "max_temp_c": 27.3,
+     "alert": null
+    },
+    {
+     "date": "2027-01-15",
+     "rain_mm": 0,
+     "max_temp_c": 22.7,
+     "alert": null
+    },
+    {
+     "date": "2027-01-16",
+     "rain_mm": 0,
+     "max_temp_c": 27.8,
+     "alert": null
+    },
+    {
+     "date": "2027-01-17",
+     "rain_mm": 1.2,
+     "max_temp_c": 22.8,
+     "alert": null
+    },
+    {
+     "date": "2027-01-18",
+     "rain_mm": 0,
+     "max_temp_c": 22.1,
+     "alert": null
+    },
+    {
+     "date": "2027-01-19",
+     "rain_mm": 0,
+     "max_temp_c": 17.0,
+     "alert": null
+    },
+    {
+     "date": "2027-01-20",
+     "rain_mm": 1.2,
+     "max_temp_c": 25.6,
+     "alert": null
+    },
+    {
+     "date": "2027-01-21",
+     "rain_mm": 0,
+     "max_temp_c": 24.2,
+     "alert": null
+    },
+    {
+     "date": "2027-01-22",
+     "rain_mm": 2.0,
+     "max_temp_c": 17.8,
+     "alert": null
+    },
+    {
+     "date": "2027-01-23",
+     "rain_mm": 0,
+     "max_temp_c": 18.7,
+     "alert": null
+    },
+    {
+     "date": "2027-01-24",
+     "rain_mm": 0,
+     "max_temp_c": 30.6,
+     "alert": null
+    },
+    {
+     "date": "2027-01-25",
+     "rain_mm": 2.0,
+     "max_temp_c": 26.3,
+     "alert": null
+    },
+    {
+     "date": "2027-01-26",
+     "rain_mm": 0,
+     "max_temp_c": 27.7,
+     "alert": null
+    },
+    {
+     "date": "2027-01-27",
+     "rain_mm": 0,
+     "max_temp_c": 26.0,
+     "alert": null
+    },
+    {
+     "date": "2027-01-28",
+     "rain_mm": 2.0,
+     "max_temp_c": 19.2,
+     "alert": null
+    },
+    {
+     "date": "2027-01-29",
+     "rain_mm": 0,
+     "max_temp_c": 30.8,
+     "alert": null
+    },
+    {
+     "date": "2027-01-30",
+     "rain_mm": 0,
+     "max_temp_c": 27.3,
+     "alert": null
+    },
+    {
+     "date": "2027-01-31",
+     "rain_mm": 0,
+     "max_temp_c": 30.8,
+     "alert": null
+    }
+   ]
+  },
+  "nashik": {
+   "state": "Maharashtra",
+   "aliases": [
+    "nashik",
+    "maharashtra"
+   ],
+   "forecast": [
+    {
+     "date": "2026-12-01",
+     "rain_mm": 0,
+     "max_temp_c": 18.6,
+     "alert": null
+    },
+    {
+     "date": "2026-12-02",
+     "rain_mm": 0,
+     "max_temp_c": 25.3,
+     "alert": null
+    },
+    {
+     "date": "2026-12-03",
+     "rain_mm": 2.0,
+     "max_temp_c": 18.8,
+     "alert": null
+    },
+    {
+     "date": "2026-12-04",
+     "rain_mm": 1.2,
+     "max_temp_c": 27.5,
+     "alert": null
+    },
+    {
+     "date": "2026-12-05",
+     "rain_mm": 1.2,
+     "max_temp_c": 28.5,
+     "alert": null
+    },
+    {
+     "date": "2026-12-06",
+     "rain_mm": 0.5,
+     "max_temp_c": 27.3,
+     "alert": null
+    },
+    {
+     "date": "2026-12-07",
+     "rain_mm": 2.0,
+     "max_temp_c": 30.6,
+     "alert": null
+    },
+    {
+     "date": "2026-12-08",
+     "rain_mm": 0.5,
+     "max_temp_c": 24.6,
+     "alert": null
+    },
+    {
+     "date": "2026-12-09",
+     "rain_mm": 18.2,
+     "max_temp_c": 22.7,
+     "alert": "Heavy rain - field work not advised"
+    },
+    {
+     "date": "2026-12-10",
+     "rain_mm": 0,
+     "max_temp_c": 25.7,
+     "alert": null
+    },
+    {
+     "date": "2026-12-11",
+     "rain_mm": 1.2,
+     "max_temp_c": 22.5,
+     "alert": null
+    },
+    {
+     "date": "2026-12-12",
+     "rain_mm": 0,
+     "max_temp_c": 18.1,
+     "alert": null
+    },
+    {
+     "date": "2026-12-13",
+     "rain_mm": 0,
+     "max_temp_c": 30.2,
+     "alert": null
+    },
+    {
+     "date": "2026-12-14",
+     "rain_mm": 0,
+     "max_temp_c": 29.3,
+     "alert": null
+    },
+    {
+     "date": "2026-12-15",
+     "rain_mm": 0,
+     "max_temp_c": 28.7,
+     "alert": null
+    },
+    {
+     "date": "2026-12-16",
+     "rain_mm": 0,
+     "max_temp_c": 23.5,
+     "alert": null
+    },
+    {
+     "date": "2026-12-17",
+     "rain_mm": 0,
+     "max_temp_c": 29.3,
+     "alert": null
+    },
+    {
+     "date": "2026-12-18",
+     "rain_mm": 29.0,
+     "max_temp_c": 21.3,
+     "alert": "Heavy rain - field work not advised"
+    },
+    {
+     "date": "2026-12-19",
+     "rain_mm": 22.7,
+     "max_temp_c": 27.6,
+     "alert": "Heavy rain - field work not advised"
+    },
+    {
+     "date": "2026-12-20",
+     "rain_mm": 0.5,
+     "max_temp_c": 27.5,
+     "alert": null
+    },
+    {
+     "date": "2026-12-21",
+     "rain_mm": 1.2,
+     "max_temp_c": 20.3,
+     "alert": null
+    },
+    {
+     "date": "2026-12-22",
+     "rain_mm": 1.2,
+     "max_temp_c": 24.1,
+     "alert": null
+    },
+    {
+     "date": "2026-12-23",
+     "rain_mm": 0,
+     "max_temp_c": 26.4,
+     "alert": null
+    },
+    {
+     "date": "2026-12-24",
+     "rain_mm": 0,
+     "max_temp_c": 17.1,
+     "alert": null
+    },
+    {
+     "date": "2026-12-25",
+     "rain_mm": 0,
+     "max_temp_c": 27.9,
+     "alert": null
+    },
+    {
+     "date": "2026-12-26",
+     "rain_mm": 0,
+     "max_temp_c": 24.0,
+     "alert": null
+    },
+    {
+     "date": "2026-12-27",
+     "rain_mm": 0.5,
+     "max_temp_c": 21.2,
+     "alert": null
+    },
+    {
+     "date": "2026-12-28",
+     "rain_mm": 0.5,
+     "max_temp_c": 29.9,
+     "alert": null
+    },
+    {
+     "date": "2026-12-29",
+     "rain_mm": 0,
+     "max_temp_c": 30.6,
+     "alert": null
+    },
+    {
+     "date": "2026-12-30",
+     "rain_mm": 0,
+     "max_temp_c": 21.8,
+     "alert": null
+    },
+    {
+     "date": "2026-12-31",
+     "rain_mm": 2.0,
+     "max_temp_c": 26.2,
+     "alert": null
+    },
+    {
+     "date": "2027-01-01",
+     "rain_mm": 2.0,
+     "max_temp_c": 29.4,
+     "alert": null
+    },
+    {
+     "date": "2027-01-02",
+     "rain_mm": 0,
+     "max_temp_c": 26.5,
+     "alert": null
+    },
+    {
+     "date": "2027-01-03",
+     "rain_mm": 0,
+     "max_temp_c": 21.5,
+     "alert": null
+    },
+    {
+     "date": "2027-01-04",
+     "rain_mm": 0,
+     "max_temp_c": 22.4,
+     "alert": null
+    },
+    {
+     "date": "2027-01-05",
+     "rain_mm": 0,
+     "max_temp_c": 17.5,
+     "alert": null
+    },
+    {
+     "date": "2027-01-06",
+     "rain_mm": 0,
+     "max_temp_c": 27.3,
+     "alert": null
+    },
+    {
+     "date": "2027-01-07",
+     "rain_mm": 0.5,
+     "max_temp_c": 29.1,
+     "alert": null
+    },
+    {
+     "date": "2027-01-08",
+     "rain_mm": 0.5,
+     "max_temp_c": 22.5,
+     "alert": null
+    },
+    {
+     "date": "2027-01-09",
+     "rain_mm": 0,
+     "max_temp_c": 30.2,
+     "alert": null
+    },
+    {
+     "date": "2027-01-10",
+     "rain_mm": 0.5,
+     "max_temp_c": 20.7,
+     "alert": null
+    },
+    {
+     "date": "2027-01-11",
+     "rain_mm": 0,
+     "max_temp_c": 28.8,
+     "alert": null
+    },
+    {
+     "date": "2027-01-12",
+     "rain_mm": 0,
+     "max_temp_c": 19.3,
+     "alert": null
+    },
+    {
+     "date": "2027-01-13",
+     "rain_mm": 0,
+     "max_temp_c": 22.5,
+     "alert": null
+    },
+    {
+     "date": "2027-01-14",
+     "rain_mm": 1.2,
+     "max_temp_c": 23.5,
+     "alert": null
+    },
+    {
+     "date": "2027-01-15",
+     "rain_mm": 2.0,
+     "max_temp_c": 30.9,
+     "alert": null
+    },
+    {
+     "date": "2027-01-16",
+     "rain_mm": 1.2,
+     "max_temp_c": 19.6,
+     "alert": null
+    },
+    {
+     "date": "2027-01-17",
+     "rain_mm": 0,
+     "max_temp_c": 30.9,
+     "alert": null
+    },
+    {
+     "date": "2027-01-18",
+     "rain_mm": 0.5,
+     "max_temp_c": 28.9,
+     "alert": null
+    },
+    {
+     "date": "2027-01-19",
+     "rain_mm": 1.2,
+     "max_temp_c": 22.7,
+     "alert": null
+    },
+    {
+     "date": "2027-01-20",
+     "rain_mm": 2.0,
+     "max_temp_c": 20.0,
+     "alert": null
+    },
+    {
+     "date": "2027-01-21",
+     "rain_mm": 2.0,
+     "max_temp_c": 18.5,
+     "alert": null
+    },
+    {
+     "date": "2027-01-22",
+     "rain_mm": 0,
+     "max_temp_c": 22.3,
+     "alert": null
+    },
+    {
+     "date": "2027-01-23",
+     "rain_mm": 0,
+     "max_temp_c": 26.9,
+     "alert": null
+    },
+    {
+     "date": "2027-01-24",
+     "rain_mm": 0,
+     "max_temp_c": 26.8,
+     "alert": null
+    },
+    {
+     "date": "2027-01-25",
+     "rain_mm": 1.2,
+     "max_temp_c": 28.0,
+     "alert": null
+    },
+    {
+     "date": "2027-01-26",
+     "rain_mm": 0,
+     "max_temp_c": 26.6,
+     "alert": null
+    },
+    {
+     "date": "2027-01-27",
+     "rain_mm": 0,
+     "max_temp_c": 20.7,
+     "alert": null
+    },
+    {
+     "date": "2027-01-28",
+     "rain_mm": 0,
+     "max_temp_c": 20.3,
+     "alert": null
+    },
+    {
+     "date": "2027-01-29",
+     "rain_mm": 0.5,
+     "max_temp_c": 21.3,
+     "alert": null
+    },
+    {
+     "date": "2027-01-30",
+     "rain_mm": 2.0,
+     "max_temp_c": 29.0,
+     "alert": null
+    },
+    {
+     "date": "2027-01-31",
+     "rain_mm": 2.0,
+     "max_temp_c": 19.3,
+     "alert": null
+    }
+   ]
+  },
+  "mandya": {
+   "state": "Karnataka",
+   "aliases": [
+    "mandya",
+    "karnataka"
+   ],
+   "forecast": [
+    {
+     "date": "2026-12-01",
+     "rain_mm": 2.0,
+     "max_temp_c": 21.2,
+     "alert": null
+    },
+    {
+     "date": "2026-12-02",
+     "rain_mm": 0,
+     "max_temp_c": 20.7,
+     "alert": null
+    },
+    {
+     "date": "2026-12-03",
+     "rain_mm": 1.2,
+     "max_temp_c": 29.4,
+     "alert": null
+    },
+    {
+     "date": "2026-12-04",
+     "rain_mm": 0.5,
+     "max_temp_c": 27.4,
+     "alert": null
+    },
+    {
+     "date": "2026-12-05",
+     "rain_mm": 2.0,
+     "max_temp_c": 21.4,
+     "alert": null
+    },
+    {
+     "date": "2026-12-06",
+     "rain_mm": 0,
+     "max_temp_c": 20.3,
+     "alert": null
+    },
+    {
+     "date": "2026-12-07",
+     "rain_mm": 0,
+     "max_temp_c": 26.7,
+     "alert": null
+    },
+    {
+     "date": "2026-12-08",
+     "rain_mm": 11.4,
+     "max_temp_c": 22.0,
+     "alert": "Moderate rain - field work not advised"
+    },
+    {
+     "date": "2026-12-09",
+     "rain_mm": 0,
+     "max_temp_c": 28.2,
+     "alert": null
+    },
+    {
+     "date": "2026-12-10",
+     "rain_mm": 0,
+     "max_temp_c": 26.5,
+     "alert": null
+    },
+    {
+     "date": "2026-12-11",
+     "rain_mm": 0,
+     "max_temp_c": 24.9,
+     "alert": null
+    },
+    {
+     "date": "2026-12-12",
+     "rain_mm": 0,
+     "max_temp_c": 28.2,
+     "alert": null
+    },
+    {
+     "date": "2026-12-13",
+     "rain_mm": 0,
+     "max_temp_c": 26.4,
+     "alert": null
+    },
+    {
+     "date": "2026-12-14",
+     "rain_mm": 0,
+     "max_temp_c": 29.2,
+     "alert": null
+    },
+    {
+     "date": "2026-12-15",
+     "rain_mm": 11.5,
+     "max_temp_c": 29.1,
+     "alert": "Moderate rain - field work not advised"
+    },
+    {
+     "date": "2026-12-16",
+     "rain_mm": 20.9,
+     "max_temp_c": 24.8,
+     "alert": "Heavy rain - field work not advised"
+    },
+    {
+     "date": "2026-12-17",
+     "rain_mm": 0.5,
+     "max_temp_c": 19.0,
+     "alert": null
+    },
+    {
+     "date": "2026-12-18",
+     "rain_mm": 0,
+     "max_temp_c": 22.4,
+     "alert": null
+    },
+    {
+     "date": "2026-12-19",
+     "rain_mm": 0,
+     "max_temp_c": 23.8,
+     "alert": null
+    },
+    {
+     "date": "2026-12-20",
+     "rain_mm": 0,
+     "max_temp_c": 26.6,
+     "alert": null
+    },
+    {
+     "date": "2026-12-21",
+     "rain_mm": 0.5,
+     "max_temp_c": 18.3,
+     "alert": null
+    },
+    {
+     "date": "2026-12-22",
+     "rain_mm": 0,
+     "max_temp_c": 22.6,
+     "alert": null
+    },
+    {
+     "date": "2026-12-23",
+     "rain_mm": 0,
+     "max_temp_c": 25.1,
+     "alert": null
+    },
+    {
+     "date": "2026-12-24",
+     "rain_mm": 2.0,
+     "max_temp_c": 26.1,
+     "alert": null
+    },
+    {
+     "date": "2026-12-25",
+     "rain_mm": 0,
+     "max_temp_c": 26.6,
+     "alert": null
+    },
+    {
+     "date": "2026-12-26",
+     "rain_mm": 0.5,
+     "max_temp_c": 30.4,
+     "alert": null
+    },
+    {
+     "date": "2026-12-27",
+     "rain_mm": 1.2,
+     "max_temp_c": 18.0,
+     "alert": null
+    },
+    {
+     "date": "2026-12-28",
+     "rain_mm": 0.5,
+     "max_temp_c": 30.2,
+     "alert": null
+    },
+    {
+     "date": "2026-12-29",
+     "rain_mm": 8.1,
+     "max_temp_c": 26.9,
+     "alert": "Moderate rain - field work not advised"
+    },
+    {
+     "date": "2026-12-30",
+     "rain_mm": 1.2,
+     "max_temp_c": 17.4,
+     "alert": null
+    },
+    {
+     "date": "2026-12-31",
+     "rain_mm": 1.2,
+     "max_temp_c": 21.2,
+     "alert": null
+    },
+    {
+     "date": "2027-01-01",
+     "rain_mm": 2.0,
+     "max_temp_c": 28.8,
+     "alert": null
+    },
+    {
+     "date": "2027-01-02",
+     "rain_mm": 0,
+     "max_temp_c": 19.9,
+     "alert": null
+    },
+    {
+     "date": "2027-01-03",
+     "rain_mm": 0,
+     "max_temp_c": 30.7,
+     "alert": null
+    },
+    {
+     "date": "2027-01-04",
+     "rain_mm": 0.5,
+     "max_temp_c": 19.9,
+     "alert": null
+    },
+    {
+     "date": "2027-01-05",
+     "rain_mm": 0,
+     "max_temp_c": 24.2,
+     "alert": null
+    },
+    {
+     "date": "2027-01-06",
+     "rain_mm": 0.5,
+     "max_temp_c": 19.0,
+     "alert": null
+    },
+    {
+     "date": "2027-01-07",
+     "rain_mm": 1.2,
+     "max_temp_c": 20.7,
+     "alert": null
+    },
+    {
+     "date": "2027-01-08",
+     "rain_mm": 0,
+     "max_temp_c": 20.0,
+     "alert": null
+    },
+    {
+     "date": "2027-01-09",
+     "rain_mm": 1.2,
+     "max_temp_c": 21.5,
+     "alert": null
+    },
+    {
+     "date": "2027-01-10",
+     "rain_mm": 1.2,
+     "max_temp_c": 22.5,
+     "alert": null
+    },
+    {
+     "date": "2027-01-11",
+     "rain_mm": 0,
+     "max_temp_c": 28.9,
+     "alert": null
+    },
+    {
+     "date": "2027-01-12",
+     "rain_mm": 1.2,
+     "max_temp_c": 26.1,
+     "alert": null
+    },
+    {
+     "date": "2027-01-13",
+     "rain_mm": 0.5,
+     "max_temp_c": 29.3,
+     "alert": null
+    },
+    {
+     "date": "2027-01-14",
+     "rain_mm": 0,
+     "max_temp_c": 18.0,
+     "alert": null
+    },
+    {
+     "date": "2027-01-15",
+     "rain_mm": 0,
+     "max_temp_c": 19.1,
+     "alert": null
+    },
+    {
+     "date": "2027-01-16",
+     "rain_mm": 0.5,
+     "max_temp_c": 23.9,
+     "alert": null
+    },
+    {
+     "date": "2027-01-17",
+     "rain_mm": 0,
+     "max_temp_c": 29.4,
+     "alert": null
+    },
+    {
+     "date": "2027-01-18",
+     "rain_mm": 0,
+     "max_temp_c": 22.0,
+     "alert": null
+    },
+    {
+     "date": "2027-01-19",
+     "rain_mm": 0,
+     "max_temp_c": 27.1,
+     "alert": null
+    },
+    {
+     "date": "2027-01-20",
+     "rain_mm": 2.0,
+     "max_temp_c": 17.2,
+     "alert": null
+    },
+    {
+     "date": "2027-01-21",
+     "rain_mm": 0,
+     "max_temp_c": 27.5,
+     "alert": null
+    },
+    {
+     "date": "2027-01-22",
+     "rain_mm": 0,
+     "max_temp_c": 24.6,
+     "alert": null
+    },
+    {
+     "date": "2027-01-23",
+     "rain_mm": 0,
+     "max_temp_c": 30.4,
+     "alert": null
+    },
+    {
+     "date": "2027-01-24",
+     "rain_mm": 0.5,
+     "max_temp_c": 23.3,
+     "alert": null
+    },
+    {
+     "date": "2027-01-25",
+     "rain_mm": 0,
+     "max_temp_c": 28.1,
+     "alert": null
+    },
+    {
+     "date": "2027-01-26",
+     "rain_mm": 1.2,
+     "max_temp_c": 18.6,
+     "alert": null
+    },
+    {
+     "date": "2027-01-27",
+     "rain_mm": 0,
+     "max_temp_c": 26.0,
+     "alert": null
+    },
+    {
+     "date": "2027-01-28",
+     "rain_mm": 0,
+     "max_temp_c": 26.4,
+     "alert": null
+    },
+    {
+     "date": "2027-01-29",
+     "rain_mm": 0,
+     "max_temp_c": 26.7,
+     "alert": null
+    },
+    {
+     "date": "2027-01-30",
+     "rain_mm": 1.2,
+     "max_temp_c": 26.7,
+     "alert": null
+    },
+    {
+     "date": "2027-01-31",
+     "rain_mm": 2.0,
+     "max_temp_c": 17.1,
+     "alert": null
+    }
+   ]
+  }
+ }
+}

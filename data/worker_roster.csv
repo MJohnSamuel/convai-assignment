@@ -1,0 +1,21 @@
+worker_id,name,role,available_days
+W01,Arjun (synthetic),cutter,Tue;Thu;Sat;Sun
+W02,Baldev (synthetic),cutter,Tue;Wed;Thu;Fri;Sat;Sun
+W03,Chetan (synthetic),cutter,Tue;Thu;Fri;Sat;Sun
+W04,Deepa (synthetic),carrier,Mon;Tue;Thu;Fri;Sat
+W05,Esha (synthetic),cutter,Mon;Tue;Wed;Thu;Sat;Sun
+W06,Farhan (synthetic),cutter,Wed;Thu;Fri;Sat
+W07,Gurpreet (synthetic),cutter,Mon;Tue;Thu;Sat;Sun
+W08,Harish (synthetic),carrier,Mon;Tue;Wed;Thu;Fri;Sat
+W09,Indu (synthetic),cutter,Mon;Tue;Wed;Thu;Fri;Sat
+W10,Jaswant (synthetic),cutter,Tue;Thu;Fri;Sat
+W11,Kavita (synthetic),cutter,Mon;Tue;Wed;Thu;Sun
+W12,Lakhan (synthetic),carrier,Mon;Tue;Wed;Thu;Fri;Sat
+W13,Meena (synthetic),cutter,Mon;Wed;Thu;Sat;Sun
+W14,Naveen (synthetic),cutter,Mon;Tue;Fri;Sat;Sun
+W15,Omkar (synthetic),cutter,Mon;Wed;Thu;Fri;Sat
+W16,Pooja (synthetic),carrier,Mon;Wed;Thu;Sat;Sun
+W17,Rakesh (synthetic),cutter,Mon;Wed;Sat;Sun
+W18,Sunita (synthetic),cutter,Mon;Wed;Fri;Sun
+W19,Tara (synthetic),cutter,Mon;Tue;Wed;Thu;Sat;Sun
+W20,Vikram (synthetic),carrier,Mon;Tue;Wed;Thu;Fri;Sat

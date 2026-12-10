@@ -1,0 +1,94 @@
+{
+  "_note": "SYNTHETIC work rates for coursework. Rates are acres harvested per crew member per 8-hour day in a mixed crew (cutters/pickers plus carriers/bundlers). They are illustrative values, not agronomic advice.",
+  "standard_hours_per_day": 8,
+  "lead_ratio": 12,
+  "crops": {
+    "wheat": {
+      "display": "Wheat",
+      "aliases": ["wheat", "gehun", "gehu", "gehoon"],
+      "rates": {"manual": 0.125, "machine": 0.75},
+      "support_share": 0.25,
+      "max_hours_per_day": 10,
+      "notes": "Machine-assisted = reaper-binder with a support crew."
+    },
+    "paddy": {
+      "display": "Paddy (rice)",
+      "aliases": ["paddy", "rice", "dhan", "dhaan"],
+      "rates": {"manual": 0.10, "machine": 0.60},
+      "support_share": 0.30,
+      "max_hours_per_day": 9,
+      "notes": "Manual rate includes bundling; threshing is not included."
+    },
+    "maize": {
+      "display": "Maize",
+      "aliases": ["maize", "corn", "makka", "makki"],
+      "rates": {"manual": 0.15, "machine": 0.80},
+      "support_share": 0.25,
+      "max_hours_per_day": 10,
+      "notes": "Cob picking plus stalk cutting."
+    },
+    "sugarcane": {
+      "display": "Sugarcane",
+      "aliases": ["sugarcane", "sugar cane", "cane", "ganna"],
+      "rates": {"manual": 0.05, "machine": 0.40},
+      "support_share": 0.35,
+      "max_hours_per_day": 9,
+      "notes": "Includes de-trashing and loading."
+    },
+    "cotton": {
+      "display": "Cotton",
+      "aliases": ["cotton", "kapas"],
+      "rates": {"manual": 0.08, "machine": null},
+      "support_share": 0.15,
+      "max_hours_per_day": 8,
+      "notes": "Hand picking only in this dataset."
+    },
+    "potato": {
+      "display": "Potato",
+      "aliases": ["potato", "potatoes", "aloo", "alu"],
+      "rates": {"manual": 0.12, "machine": 0.70},
+      "support_share": 0.40,
+      "max_hours_per_day": 9,
+      "notes": "Machine-assisted = tractor digger with a pick-up crew."
+    },
+    "tomato": {
+      "display": "Tomato",
+      "aliases": ["tomato", "tomatoes", "tamatar"],
+      "rates": {"manual": 0.06, "machine": null},
+      "support_share": 0.30,
+      "max_hours_per_day": 8,
+      "notes": "Single picking round; grading is not included."
+    },
+    "soybean": {
+      "display": "Soybean",
+      "aliases": ["soybean", "soybeans", "soya", "soyabean"],
+      "rates": {"manual": 0.14, "machine": 0.85},
+      "support_share": 0.20,
+      "max_hours_per_day": 10,
+      "notes": ""
+    },
+    "groundnut": {
+      "display": "Groundnut",
+      "aliases": ["groundnut", "groundnuts", "peanut", "peanuts", "moongphali"],
+      "rates": {"manual": 0.09, "machine": 0.55},
+      "support_share": 0.35,
+      "max_hours_per_day": 9,
+      "notes": "Uprooting plus stripping."
+    },
+    "mustard": {
+      "display": "Mustard",
+      "aliases": ["mustard", "sarson", "rapeseed"],
+      "rates": {"manual": 0.13, "machine": 0.70},
+      "support_share": 0.20,
+      "max_hours_per_day": 10,
+      "notes": ""
+    }
+  },
+  "units": {
+    "acre": {"aliases": ["acre", "acres", "ac", "acr"], "to_acres": 1.0},
+    "hectare": {"aliases": ["hectare", "hectares", "ha", "hect"], "to_acres": 2.47105},
+    "guntha": {"aliases": ["guntha", "gunthas", "gunta", "guntas"], "to_acres": 0.025},
+    "kanal": {"aliases": ["kanal", "kanals"], "to_acres": 0.125},
+    "bigha": {"aliases": ["bigha", "bighas", "beegha"], "to_acres": null, "ambiguous": "about 0.25 to 1.6 acres"}
+  }
+}
