@@ -62,7 +62,7 @@ TOOL_SCHEMA: Dict[str, Any] = {
                 "region": {**_NULLABLE_STR, "description": "Region/district name if mentioned."},
                 "ambiguous_number": {**_NULLABLE_NUM, "description": "A bare number whose meaning (workers vs days) is unclear."},
                 "availability_changes": {
-                    "type": "array",
+                    "type": ["array", "null"],
                     "description": "Rain/holiday days or changes in worker numbers on specific days.",
                     "items": {
                         "type": "object",
