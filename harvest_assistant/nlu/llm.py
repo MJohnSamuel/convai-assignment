@@ -75,7 +75,6 @@ TOOL_SCHEMA: Dict[str, Any] = {
                             "blocked": {"type": "boolean", "description": "No harvesting possible that day."},
                             "reason": _NULLABLE_STR,
                         },
-                        "required": ["onwards", "blocked"],
                     },
                 },
             },
