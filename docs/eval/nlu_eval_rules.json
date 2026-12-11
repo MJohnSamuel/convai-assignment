@@ -1,0 +1,185 @@
+{
+ "meta": {
+  "mode": "rules",
+  "model": null,
+  "repeats": 3,
+  "n_utterances": 45,
+  "python": "3.13.18",
+  "temperature": 0,
+  "run_at": "2026-12-07T01:22:40"
+ },
+ "aggregate": {
+  "intent_accuracy": {
+   "mean": 0.8888888888888888,
+   "std": 0.0
+  },
+  "slot_precision": {
+   "mean": 0.9861111111111112,
+   "std": 0.0
+  },
+  "slot_recall": {
+   "mean": 0.9342105263157895,
+   "std": 0.0
+  },
+  "slot_f1": {
+   "mean": 0.9594594594594595,
+   "std": 0.0
+  },
+  "frame_exact_match": {
+   "mean": 0.8444444444444444,
+   "std": 0.0
+  },
+  "latency_mean_ms": {
+   "mean": 0.2045115555642109,
+   "std": 0.14093672231704776
+  },
+  "latency_p50_ms": {
+   "mean": 0.10382100003880623,
+   "std": 0.0036478058811431225
+  },
+  "latency_p95_ms": {
+   "mean": 0.2310879999640747,
+   "std": 0.119591606559404
+  },
+  "mean_tokens": {
+   "mean": 0,
+   "std": 0.0
+  },
+  "fallbacks": {
+   "mean": 0,
+   "std": 0.0
+  }
+ },
+ "runs": [
+  {
+   "intent_accuracy": 0.8888888888888888,
+   "slot_precision": 0.9861111111111112,
+   "slot_recall": 0.9342105263157895,
+   "slot_f1": 0.9594594594594595,
+   "frame_exact_match": 0.8444444444444444,
+   "latency_mean_ms": 0.40372957778345153,
+   "latency_p50_ms": 0.10749300008683349,
+   "latency_p95_ms": 0.3993259999788279,
+   "mean_tokens": 0,
+   "fallbacks": 0
+  },
+  {
+   "intent_accuracy": 0.8888888888888888,
+   "slot_precision": 0.9861111111111112,
+   "slot_recall": 0.9342105263157895,
+   "slot_f1": 0.9594594594594595,
+   "frame_exact_match": 0.8444444444444444,
+   "latency_mean_ms": 0.11027602223900128,
+   "latency_p50_ms": 0.10512299991205509,
+   "latency_p95_ms": 0.1619760000721726,
+   "mean_tokens": 0,
+   "fallbacks": 0
+  },
+  {
+   "intent_accuracy": 0.8888888888888888,
+   "slot_precision": 0.9861111111111112,
+   "slot_recall": 0.9342105263157895,
+   "slot_f1": 0.9594594594594595,
+   "frame_exact_match": 0.8444444444444444,
+   "latency_mean_ms": 0.09952906667017992,
+   "latency_p50_ms": 0.09884700011753011,
+   "latency_p95_ms": 0.1319619998412236,
+   "mean_tokens": 0,
+   "fallbacks": 0
+  }
+ ],
+ "errors_last_run": [
+  {
+   "id": 8,
+   "text": "the field is roughly twelve and a half acres of mustard",
+   "gold_intent": "provide_info",
+   "pred_intent": "provide_info",
+   "missing": [
+    [
+     "area_unit",
+     "acre"
+    ],
+    [
+     "area_value",
+     "12.5"
+    ]
+   ],
+   "extra": [],
+   "source": "rules"
+  },
+  {
+   "id": 11,
+   "text": "we start harvesting cotton on 14 Dec, 10 acres, 20 pickers",
+   "gold_intent": "provide_info",
+   "pred_intent": "provide_info",
+   "missing": [
+    [
+     "start_date",
+     "2026-12-14"
+    ]
+   ],
+   "extra": [],
+   "source": "rules"
+  },
+  {
+   "id": 23,
+   "text": "Saturday is a festival holiday, nobody will work",
+   "gold_intent": "availability_change",
+   "pred_intent": "out_of_scope",
+   "missing": [
+    [
+     "availability",
+     "blocked@2026-12-12"
+    ]
+   ],
+   "extra": [],
+   "source": "rules"
+  },
+  {
+   "id": 24,
+   "text": "Rain is forecast for the 12th",
+   "gold_intent": "availability_change",
+   "pred_intent": "unclear",
+   "missing": [
+    [
+     "availability",
+     "blocked@2026-12-12"
+    ]
+   ],
+   "extra": [],
+   "source": "rules"
+  },
+  {
+   "id": 25,
+   "text": "half the crew won't turn up on Friday",
+   "gold_intent": "availability_change",
+   "pred_intent": "unclear",
+   "missing": [],
+   "extra": [],
+   "source": "rules"
+  },
+  {
+   "id": 29,
+   "text": "could we finish sooner if we bring in a reaper?",
+   "gold_intent": "what_if",
+   "pred_intent": "provide_info",
+   "missing": [],
+   "extra": [],
+   "source": "rules"
+  },
+  {
+   "id": 41,
+   "text": "what's the price of wheat in the mandi today?",
+   "gold_intent": "out_of_scope",
+   "pred_intent": "provide_info",
+   "missing": [],
+   "extra": [
+    [
+     "crop",
+     "wheat"
+    ]
+   ],
+   "source": "rules"
+  }
+ ]
+}
