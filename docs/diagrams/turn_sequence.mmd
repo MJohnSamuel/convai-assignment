@@ -1,0 +1,30 @@
+sequenceDiagram
+  autonumber
+  actor U as User
+  participant UI as Streamlit / CLI
+  participant FA as HarvestAssistant
+  participant DB as SQLite store
+  participant DM as DialogueManager
+  participant N as HybridNLU
+  participant G as Groq LLM
+  participant R as Rule parser
+  participant P as Planning engine
+  U->>UI: "actually it's 25 acres"
+  UI->>FA: handle(session_id, text)
+  FA->>DB: load DialogueState
+  FA->>DM: handle(state, text)
+  DM->>DM: input checks (empty, length)
+  DM->>N: parse(text, context: expected_slot, state, last 4 turns)
+  N->>R: parse (always, cheap)
+  N->>G: chat.completions + tool extract_harvest_info (temp 0)
+  G-->>N: tool_call arguments (JSON)
+  N->>N: Pydantic validation, gap-fill from rules
+  N-->>DM: NLUResult(intent=correction, area=25 acre)
+  DM->>DM: validate + update slots, record diff
+  DM->>P: compute_plan(PlanInputs)
+  P-->>DM: PlanResult (crew, finish, schedule, options)
+  DM->>DM: render template, plan_version += 1
+  DM-->>FA: TurnOutput(reply, plan, events)
+  FA->>DB: save state + log turn (intent, source, latency, tokens)
+  FA-->>UI: Reply
+  UI-->>U: plan v2 + "What changed: crew 48 -> 40"

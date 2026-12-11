@@ -1,0 +1,41 @@
+flowchart TB
+  U([Farm manager]) --> UI
+  subgraph L1["Interface layer — Member 4"]
+    UI["Streamlit chat UI<br/>streamlit_app.py"]
+    CLI["CLI<br/>harvest_assistant/cli.py"]
+  end
+  UI --> FA
+  CLI --> FA
+  subgraph L2["Application layer — Member 4"]
+    FA["HarvestAssistant facade<br/>app/assistant.py<br/>error guard, timing, logging"]
+    ST[("SQLite<br/>sessions + turns<br/>app/store.py")]
+  end
+  FA <-->|load / save state| ST
+  FA --> DM
+  subgraph L3["Dialogue layer — Member 2"]
+    DM["DialogueManager<br/>dialogue/manager.py<br/>slot filling, corrections,<br/>what-if, validation"]
+    DS["DialogueState<br/>dialogue/state.py"]
+    RG["Response templates<br/>dialogue/responses.py"]
+  end
+  DM --- DS
+  DM --> RG
+  DM -->|text + context| NLU
+  subgraph L4["Understanding layer — Member 1"]
+    NLU["HybridNLU router<br/>nlu/hybrid.py"]
+    LLM["GroqNLU<br/>nlu/llm.py<br/>forced tool call, JSON schema"]
+    RB["RuleBasedNLU<br/>nlu/rules.py + dates.py"]
+  end
+  NLU -->|1st| LLM
+  NLU -->|fallback / gap-fill| RB
+  LLM <-->|HTTPS| GQ[["Groq Cloud<br/>openai/gpt-oss-20b"]]
+  DM -->|PlanInputs| PE
+  subgraph L5["Planning layer — Member 3"]
+    PE["Planning engine<br/>planner/engine.py<br/>day-by-day simulation"]
+    CT["Catalog<br/>planner/catalog.py"]
+    TL["Mock tools<br/>planner/tools.py<br/>weather, roster"]
+  end
+  PE --> CT
+  PE --> TL
+  CT -.-> D1[/"crops.json<br/>work rates, units"/]
+  TL -.-> D2[/"weather_forecast.json"/]
+  TL -.-> D3[/"worker_roster.csv"/]

@@ -1,0 +1,15 @@
+flowchart LR
+  S((start)) --> C["COLLECTING<br/>ask next missing slot:<br/>crop -> area -> workforce"]
+  C -- "invalid value / unknown crop /<br/>bigha / bare number" --> Q["CLARIFYING<br/>explain problem,<br/>expected_slot set"]
+  Q -- "valid answer" --> C
+  C -- "all required<br/>slots filled" --> P["PLANNED<br/>plan v(n)"]
+  P -- "correction or<br/>availability change" --> P2["REPLAN<br/>plan v(n+1) + diff"]
+  P2 --> P
+  P -- "what-if" --> W["WHAT-IF<br/>simulate on a copy,<br/>nothing changed yet"]
+  W -- "yes" --> P2
+  W -- "no" --> P
+  P -- "explain / show plan" --> P
+  P -- "yes" --> F["CONFIRMED"]
+  F -- "new change" --> P2
+  P -- "start over" --> C
+  F -- "goodbye" --> E((end))
